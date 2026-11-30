@@ -9,4 +9,5 @@ public class PlayerStats : MonoBehaviour
 
     [Header("Salto")]
     public float JumpForce = 10f;
+    public float FallMultiplier = 2f;
 }
