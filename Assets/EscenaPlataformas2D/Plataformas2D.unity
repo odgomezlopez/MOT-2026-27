@@ -166,6 +166,7 @@ GameObject:
   - component: {fileID: 196345196}
   - component: {fileID: 196345197}
   - component: {fileID: 196345198}
+  - component: {fileID: 196345199}
   m_Layer: 0
   m_Name: Jugador
   m_TagString: Untagged
@@ -286,6 +287,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ac56d5860dc22b648a6483db0233fe3e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FallFaster2D
+--- !u!114 &196345199
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 196345191}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9d6f723d247c714a8c7ce966f9478a9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnimatorController2D
+  runThreshold: 1
 --- !u!1 &255629294
 GameObject:
   m_ObjectHideFlags: 0
@@ -3461,6 +3475,7 @@ GameObject:
   - component: {fileID: 1810276766}
   - component: {fileID: 1810276768}
   - component: {fileID: 1810276767}
+  - component: {fileID: 1810276769}
   m_Layer: 0
   m_Name: Sprite
   m_TagString: Untagged
@@ -3580,6 +3595,28 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
+--- !u!95 &1810276769
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1810276765}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: d5aebe8d5a5bd4543980cf3e6d922c26, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &2094395829
 GameObject:
   m_ObjectHideFlags: 0
